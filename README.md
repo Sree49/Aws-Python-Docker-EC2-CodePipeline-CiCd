@@ -19,7 +19,7 @@ AWS Code Pipeline:
 
 Create new Pipeline, select IAM role, source provider: github, next add build stage- select CodeBuild project. Skip deploy and create pipeline and verify.
 
-<img src="./images/codepipeline.png" alt="Code Pipeline" width="400">
+<img src="./images/code-pipeline.png" alt="Code Pipeline" width="400">
 
 AWS CodeDeploy:
 
